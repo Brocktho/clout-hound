@@ -79,7 +79,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 4)
 stream = ExtResource("4_kek77")
 
 [node name="StarfieldSphere" type="MeshInstance3D" parent="." unique_id=451918549]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.007083893, 0.1175518, -0.06419563)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0055470467, 0.123419285, -0.06700802)
 material_override = SubResource("ShaderMaterial_starfield_spatial")
 cast_shadow = 0
 mesh = SubResource("SphereMesh_starfield")
