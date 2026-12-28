@@ -137,13 +137,13 @@ signal buffered_trick_completed(trick_name: String)
 ]
 
 @export_group("Slow Mo")
-@export var slowmo_time_scale: float = 0.1
-@export var slowmo_max_time: float = 1.5
-@export var slowmo_recharge_rate: float = 0.25
-@export var slowmo_ui_fade_speed: float = 6.0
-@export var slowmo_ui_inset_ratio: float = 0.03
-@export var slowmo_fov_zoom: float = 10.0
-@export var slowmo_wave_fade_speed: float = 6.0
+@export var slowmo_time_scale: float = 0.1;
+@export var slowmo_max_time: float = 1.5;
+@export var slowmo_recharge_rate: float = 0.25;
+@export var slowmo_ui_fade_speed: float = 6.0;
+@export var slowmo_ui_inset_ratio: float = 0.03;
+@export var slowmo_fov_zoom: float = 10.0;
+@export var slowmo_wave_fade_speed: float = 6.0;
 
 @export_group("Debug Items")
 @export var stand_height: float = 1.0;
@@ -322,7 +322,7 @@ func _ready() -> void:
 	slowmo_time_left = slowmo_max_time
 	slowmo_last_ticks = Time.get_ticks_usec()
 	trick_rng.randomize()
-	_deactivate_board_physics()
+	_deactivate_board_physics.call_deferred()
 	if board_physics:
 		add_collision_exception_with(board_physics)
 		board_physics.add_collision_exception_with(self)
@@ -512,7 +512,7 @@ func _on_record_text_done() -> void:
 func _reset_state_for_exit() -> void:
 	# Ensure we don't carry ragdoll/animation state across scene changes.
 	reset_player()
-	_deactivate_board_physics()
+	_deactivate_board_physics.call_deferred()
 	is_sliding = false
 	is_grinding = false
 	current_rail = null
@@ -1307,7 +1307,7 @@ func start_ragdoll(bail_severity: float = 1.0) -> void:
 	)
 	_activate_board_physics(board_transform, board_velocity, board_spin)
 	if board_node.get_parent() != board_physics:
-		board_node.get_parent().remove_child(board_node)
+		board_node.get_parent().remove_child.call_deferred(board_node)
 		board_physics.add_child(board_node)
 	board_node.transform = Transform3D.IDENTITY
 	
@@ -1330,8 +1330,8 @@ func _activate_board_physics(board_transform: Transform3D, initial_velocity: Vec
 	board_physics.add_collision_exception_with(self)
 	var world: Node = get_parent()
 	if board_physics.get_parent() != world:
-		board_physics.get_parent().remove_child(board_physics)
-		world.add_child(board_physics)
+		board_physics.get_parent().remove_child.call_deferred(board_physics)
+		world.add_child.call_deferred(board_physics)
 	board_physics.global_transform = board_transform
 	board_physics.linear_velocity = Vector3.ZERO
 	board_physics.angular_velocity = Vector3.ZERO
@@ -1352,8 +1352,8 @@ func _deactivate_board_physics() -> void:
 	if board_physics_shape:
 		board_physics_shape.disabled = true
 	if board_physics.get_parent() != self:
-		board_physics.get_parent().remove_child(board_physics)
-		add_child(board_physics)
+		board_physics.get_parent().remove_child.call_deferred(board_physics)
+		add_child.call_deferred(board_physics)
 	board_physics.transform = Transform3D.IDENTITY
 
 func _get_board_drop_transform(original: Transform3D) -> Transform3D:
@@ -1437,12 +1437,12 @@ func reset_player() -> void:
 		if trick:
 			trick.reset_trick_state()
 	if board_node.get_parent() != visual:
-		board_node.get_parent().remove_child(board_node)
+		board_node.get_parent().remove_child.call_deferred(board_node)
 		visual.add_child(board_node)
 		
 	board_node.position = Vector3.ZERO # Reset to original local position
 	board_node.rotation = default_board_rotation
-	_deactivate_board_physics()
+	_deactivate_board_physics.call_deferred()
 	
 	body_mesh.rotation = default_body_rotation
 	body_collision.rotation = Vector3.ZERO

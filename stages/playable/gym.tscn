@@ -132,12 +132,6 @@ size = Vector3(0.5, 0.5, 0.5)
 [sub_resource type="BoxShape3D" id="BoxShape3D_xfmdq"]
 size = Vector3(0.5, 0.5, 0.5)
 
-[sub_resource type="BoxMesh" id="BoxMesh_chrx0"]
-size = Vector3(0.5, 0.5, 0.5)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_tv0sx"]
-size = Vector3(0.5, 0.5, 0.5)
-
 [sub_resource type="BoxMesh" id="BoxMesh_4qfxm"]
 size = Vector3(0.5, 0.5, 0.5)
 
@@ -162,12 +156,6 @@ size = Vector3(0.5, 0.5, 0.5)
 [sub_resource type="BoxShape3D" id="BoxShape3D_y43ko"]
 size = Vector3(0.5, 0.5, 0.5)
 
-[sub_resource type="BoxMesh" id="BoxMesh_ig8ix"]
-size = Vector3(0.5, 0.5, 0.5)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_wc4hp"]
-size = Vector3(0.5, 0.5, 0.5)
-
 [sub_resource type="BoxMesh" id="BoxMesh_wsqtn"]
 size = Vector3(0.5, 0.5, 0.5)
 
@@ -184,18 +172,6 @@ size = Vector3(0.5, 0.5, 0.5)
 size = Vector3(0.5, 0.5, 0.5)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_t3ddo"]
-size = Vector3(0.5, 0.5, 0.5)
-
-[sub_resource type="BoxMesh" id="BoxMesh_oa42p"]
-size = Vector3(0.5, 0.5, 0.5)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_agmp2"]
-size = Vector3(0.5, 0.5, 0.5)
-
-[sub_resource type="BoxMesh" id="BoxMesh_sbmsk"]
-size = Vector3(0.5, 0.5, 0.5)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_2nxll"]
 size = Vector3(0.5, 0.5, 0.5)
 
 [sub_resource type="BoxMesh" id="BoxMesh_sxvbn"]
@@ -232,18 +208,6 @@ size = Vector3(0.5, 0.5, 0.5)
 size = Vector3(0.5, 0.5, 0.5)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_1gxs6"]
-size = Vector3(0.5, 0.5, 0.5)
-
-[sub_resource type="BoxMesh" id="BoxMesh_8junh"]
-size = Vector3(0.5, 0.5, 0.5)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_0xd3x"]
-size = Vector3(0.5, 0.5, 0.5)
-
-[sub_resource type="BoxMesh" id="BoxMesh_qpr2h"]
-size = Vector3(0.5, 0.5, 0.5)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_gyfyc"]
 size = Vector3(0.5, 0.5, 0.5)
 
 [sub_resource type="BoxMesh" id="BoxMesh_p3ipc"]
@@ -1914,51 +1878,6 @@ mesh = SubResource("BoxMesh_2fi54")
 [node name="@CollisionShape3D@147012" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147013" unique_id=290102837]
 shape = SubResource("BoxShape3D_kjd32")
 
-[node name="@StaticBody3D@147016" type="StaticBody3D" parent="@Node3D@146902" unique_id=806123349]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0.25, 18.75)
-
-[node name="@MeshInstance3D@147014" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147016" unique_id=348584139]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147015" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147016" unique_id=126163680]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147019" type="StaticBody3D" parent="@Node3D@146902" unique_id=332417547]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0.25, 19.25)
-
-[node name="@MeshInstance3D@147017" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147019" unique_id=1171936692]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147018" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147019" unique_id=2145619060]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147022" type="StaticBody3D" parent="@Node3D@146902" unique_id=1518287731]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0.25, 19.75)
-
-[node name="@MeshInstance3D@147020" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147022" unique_id=1067327540]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147021" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147022" unique_id=503788802]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147025" type="StaticBody3D" parent="@Node3D@146902" unique_id=521895702]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0.25, 20.25)
-
-[node name="@MeshInstance3D@147023" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147025" unique_id=1428367807]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147024" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147025" unique_id=865636799]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147028" type="StaticBody3D" parent="@Node3D@146902" unique_id=1358328283]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0.25, 20.75)
-
-[node name="@MeshInstance3D@147026" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147028" unique_id=1300979307]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147027" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147028" unique_id=442826604]
-shape = SubResource("BoxShape3D_kjd32")
-
 [node name="@StaticBody3D@147193" type="StaticBody3D" parent="@Node3D@146902" unique_id=235771436]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 0.25, 0.25)
 
@@ -2292,33 +2211,6 @@ mesh = SubResource("BoxMesh_2fi54")
 [node name="@CollisionShape3D@147300" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147301" unique_id=412276286]
 shape = SubResource("BoxShape3D_kjd32")
 
-[node name="@StaticBody3D@147304" type="StaticBody3D" parent="@Node3D@146902" unique_id=405274055]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 0.25, 18.75)
-
-[node name="@MeshInstance3D@147302" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147304" unique_id=94018109]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147303" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147304" unique_id=1294832160]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147307" type="StaticBody3D" parent="@Node3D@146902" unique_id=128896236]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 0.25, 19.25)
-
-[node name="@MeshInstance3D@147305" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147307" unique_id=98543122]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147306" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147307" unique_id=1815063500]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147310" type="StaticBody3D" parent="@Node3D@146902" unique_id=1483942466]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 0.25, 19.75)
-
-[node name="@MeshInstance3D@147308" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147310" unique_id=397602081]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147309" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147310" unique_id=2034007500]
-shape = SubResource("BoxShape3D_kjd32")
-
 [node name="@StaticBody3D@147481" type="StaticBody3D" parent="@Node3D@146902" unique_id=1467290022]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 0.25)
 
@@ -2562,78 +2454,6 @@ mesh = SubResource("BoxMesh_2fi54")
 [node name="@CollisionShape3D@147558" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147559" unique_id=2072836802]
 shape = SubResource("BoxShape3D_kjd32")
 
-[node name="@StaticBody3D@147562" type="StaticBody3D" parent="@Node3D@146902" unique_id=1748404223]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 13.75)
-
-[node name="@MeshInstance3D@147560" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147562" unique_id=1914484660]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147561" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147562" unique_id=1715391713]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147565" type="StaticBody3D" parent="@Node3D@146902" unique_id=1550133586]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 14.25)
-
-[node name="@MeshInstance3D@147563" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147565" unique_id=778062700]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147564" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147565" unique_id=1309314338]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147568" type="StaticBody3D" parent="@Node3D@146902" unique_id=523518581]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 14.75)
-
-[node name="@MeshInstance3D@147566" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147568" unique_id=66935153]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147567" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147568" unique_id=1571430499]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147571" type="StaticBody3D" parent="@Node3D@146902" unique_id=1267734161]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 15.25)
-
-[node name="@MeshInstance3D@147569" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147571" unique_id=1302082425]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147570" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147571" unique_id=130975353]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147574" type="StaticBody3D" parent="@Node3D@146902" unique_id=751810033]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 15.75)
-
-[node name="@MeshInstance3D@147572" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147574" unique_id=471925089]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147573" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147574" unique_id=1863284830]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147577" type="StaticBody3D" parent="@Node3D@146902" unique_id=321050225]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 16.25)
-
-[node name="@MeshInstance3D@147575" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147577" unique_id=407204709]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147576" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147577" unique_id=351160777]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147580" type="StaticBody3D" parent="@Node3D@146902" unique_id=955168112]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 16.75)
-
-[node name="@MeshInstance3D@147578" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147580" unique_id=155250009]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147579" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147580" unique_id=797267590]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147583" type="StaticBody3D" parent="@Node3D@146902" unique_id=197929007]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 17.25)
-
-[node name="@MeshInstance3D@147581" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147583" unique_id=2137712010]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147582" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147583" unique_id=796597252]
-shape = SubResource("BoxShape3D_kjd32")
-
 [node name="@StaticBody3D@147586" type="StaticBody3D" parent="@Node3D@146902" unique_id=1938589101]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 17.75)
 
@@ -2641,42 +2461,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 17.75)
 mesh = SubResource("BoxMesh_2fi54")
 
 [node name="@CollisionShape3D@147585" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147586" unique_id=1533222372]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147589" type="StaticBody3D" parent="@Node3D@146902" unique_id=2063128590]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 18.25)
-
-[node name="@MeshInstance3D@147587" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147589" unique_id=1716362873]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147588" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147589" unique_id=1184105941]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147592" type="StaticBody3D" parent="@Node3D@146902" unique_id=992367872]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 18.75)
-
-[node name="@MeshInstance3D@147590" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147592" unique_id=18661664]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147591" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147592" unique_id=1015268023]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147595" type="StaticBody3D" parent="@Node3D@146902" unique_id=1039687617]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 19.25)
-
-[node name="@MeshInstance3D@147593" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147595" unique_id=1155330570]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147594" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147595" unique_id=147319264]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147598" type="StaticBody3D" parent="@Node3D@146902" unique_id=1102844815]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 0.25, 19.75)
-
-[node name="@MeshInstance3D@147596" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147598" unique_id=71951658]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147597" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147598" unique_id=690620345]
 shape = SubResource("BoxShape3D_kjd32")
 
 [node name="@StaticBody3D@147769" type="StaticBody3D" parent="@Node3D@146902" unique_id=1154857230]
@@ -3010,33 +2794,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.75, 0.25, 18.25)
 mesh = SubResource("BoxMesh_2fi54")
 
 [node name="@CollisionShape3D@147876" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147877" unique_id=2097829491]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147880" type="StaticBody3D" parent="@Node3D@146902" unique_id=1816529055]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.75, 0.25, 18.75)
-
-[node name="@MeshInstance3D@147878" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147880" unique_id=2078952758]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147879" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147880" unique_id=708271138]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147883" type="StaticBody3D" parent="@Node3D@146902" unique_id=375417639]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.75, 0.25, 19.25)
-
-[node name="@MeshInstance3D@147881" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147883" unique_id=82021416]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147882" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147883" unique_id=1243926633]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@147886" type="StaticBody3D" parent="@Node3D@146902" unique_id=349425001]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.75, 0.25, 19.75)
-
-[node name="@MeshInstance3D@147884" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@147886" unique_id=1383501527]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@147885" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@147886" unique_id=889639920]
 shape = SubResource("BoxShape3D_kjd32")
 
 [node name="@StaticBody3D@148057" type="StaticBody3D" parent="@Node3D@146902" unique_id=392980145]
@@ -4258,15 +4015,6 @@ mesh = SubResource("BoxMesh_2fi54")
 [node name="@CollisionShape3D@149232" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@149233" unique_id=1928226786]
 shape = SubResource("BoxShape3D_kjd32")
 
-[node name="@StaticBody3D@149236" type="StaticBody3D" parent="@Node3D@146902" unique_id=2059897386]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.25, 0.25, 19.25)
-
-[node name="@MeshInstance3D@149234" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@149236" unique_id=348934468]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@149235" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@149236" unique_id=275321807]
-shape = SubResource("BoxShape3D_kjd32")
-
 [node name="@StaticBody3D@149410" type="StaticBody3D" parent="@Node3D@146902" unique_id=1078026141]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.75, 0.25, 0.25)
 
@@ -4575,15 +4323,6 @@ mesh = SubResource("BoxMesh_2fi54")
 [node name="@CollisionShape3D@149520" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@149521" unique_id=1755694509]
 shape = SubResource("BoxShape3D_kjd32")
 
-[node name="@StaticBody3D@149524" type="StaticBody3D" parent="@Node3D@146902" unique_id=1971996206]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.75, 0.25, 19.25)
-
-[node name="@MeshInstance3D@149522" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@149524" unique_id=1955566004]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@149523" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@149524" unique_id=2065748832]
-shape = SubResource("BoxShape3D_kjd32")
-
 [node name="@StaticBody3D@149698" type="StaticBody3D" parent="@Node3D@146902" unique_id=1434526546]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.25, 0.25, 0.25)
 
@@ -4889,15 +4628,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.25, 0.25, 18.75)
 mesh = SubResource("BoxMesh_2fi54")
 
 [node name="@CollisionShape3D@149808" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@149809" unique_id=1651166712]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@149812" type="StaticBody3D" parent="@Node3D@146902" unique_id=35357649]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.25, 0.25, 19.25)
-
-[node name="@MeshInstance3D@149810" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@149812" unique_id=1452864658]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@149811" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@149812" unique_id=1081933743]
 shape = SubResource("BoxShape3D_kjd32")
 
 [node name="@StaticBody3D@149986" type="StaticBody3D" parent="@Node3D@146902" unique_id=7520689]
@@ -5224,15 +4954,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.75, 0.25, 18.75)
 mesh = SubResource("BoxMesh_2fi54")
 
 [node name="@CollisionShape3D@150096" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@150097" unique_id=729949899]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@150100" type="StaticBody3D" parent="@Node3D@146902" unique_id=435620580]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.75, 0.25, 19.25)
-
-[node name="@MeshInstance3D@150098" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@150100" unique_id=614114028]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@150099" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@150100" unique_id=234416591]
 shape = SubResource("BoxShape3D_kjd32")
 
 [node name="@StaticBody3D@150274" type="StaticBody3D" parent="@Node3D@146902" unique_id=1219071564]
@@ -5577,15 +5298,6 @@ mesh = SubResource("BoxMesh_2fi54")
 [node name="@CollisionShape3D@150384" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@150385" unique_id=1095814464]
 shape = SubResource("BoxShape3D_kjd32")
 
-[node name="@StaticBody3D@150388" type="StaticBody3D" parent="@Node3D@146902" unique_id=850845152]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.25, 0.25, 19.25)
-
-[node name="@MeshInstance3D@150386" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@150388" unique_id=976464134]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@150387" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@150388" unique_id=1288564275]
-shape = SubResource("BoxShape3D_kjd32")
-
 [node name="@StaticBody3D@150562" type="StaticBody3D" parent="@Node3D@146902" unique_id=131418283]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0.25, 0.25)
 
@@ -5926,15 +5638,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0.25, 18.75)
 mesh = SubResource("BoxMesh_2fi54")
 
 [node name="@CollisionShape3D@150672" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@150673" unique_id=1555682843]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@150676" type="StaticBody3D" parent="@Node3D@146902" unique_id=2029773576]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0.25, 19.25)
-
-[node name="@MeshInstance3D@150674" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@150676" unique_id=1780987547]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@150675" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@150676" unique_id=1813889604]
 shape = SubResource("BoxShape3D_kjd32")
 
 [node name="@StaticBody3D@150850" type="StaticBody3D" parent="@Node3D@146902" unique_id=128839446]
@@ -6279,15 +5982,6 @@ mesh = SubResource("BoxMesh_2fi54")
 [node name="@CollisionShape3D@150960" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@150961" unique_id=913248357]
 shape = SubResource("BoxShape3D_kjd32")
 
-[node name="@StaticBody3D@150964" type="StaticBody3D" parent="@Node3D@146902" unique_id=1825091052]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.25, 0.25, 19.25)
-
-[node name="@MeshInstance3D@150962" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@150964" unique_id=2049936406]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@150963" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@150964" unique_id=547115805]
-shape = SubResource("BoxShape3D_kjd32")
-
 [node name="@StaticBody3D@151138" type="StaticBody3D" parent="@Node3D@146902" unique_id=1441677920]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.75, 0.25, 0.25)
 
@@ -6628,15 +6322,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.75, 0.25, 18.75)
 mesh = SubResource("BoxMesh_2fi54")
 
 [node name="@CollisionShape3D@151248" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@151249" unique_id=1873472469]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@151252" type="StaticBody3D" parent="@Node3D@146902" unique_id=619793789]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.75, 0.25, 19.25)
-
-[node name="@MeshInstance3D@151250" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@151252" unique_id=936614538]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@151251" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@151252" unique_id=212688422]
 shape = SubResource("BoxShape3D_kjd32")
 
 [node name="@StaticBody3D@151426" type="StaticBody3D" parent="@Node3D@146902" unique_id=160411670]
@@ -6982,15 +6667,6 @@ mesh = SubResource("BoxMesh_2fi54")
 [node name="@CollisionShape3D@151536" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@151537" unique_id=898665906]
 shape = SubResource("BoxShape3D_kjd32")
 
-[node name="@StaticBody3D@151540" type="StaticBody3D" parent="@Node3D@146902" unique_id=31029515]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.25, 0.25, 19.25)
-
-[node name="@MeshInstance3D@151538" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@151540" unique_id=393607960]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@151539" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@151540" unique_id=1289459102]
-shape = SubResource("BoxShape3D_kjd32")
-
 [node name="@StaticBody3D@151714" type="StaticBody3D" parent="@Node3D@146902" unique_id=1540793530]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.75, 0.25, 0.25)
 
@@ -7333,15 +7009,6 @@ mesh = SubResource("BoxMesh_2fi54")
 [node name="@CollisionShape3D@151824" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@151825" unique_id=519440877]
 shape = SubResource("BoxShape3D_kjd32")
 
-[node name="@StaticBody3D@151828" type="StaticBody3D" parent="@Node3D@146902" unique_id=1972546555]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.75, 0.25, 19.25)
-
-[node name="@MeshInstance3D@151826" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@151828" unique_id=1756623505]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@151827" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@151828" unique_id=1739311525]
-shape = SubResource("BoxShape3D_kjd32")
-
 [node name="@StaticBody3D@152002" type="StaticBody3D" parent="@Node3D@146902" unique_id=1634696323]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.25, 0.25, 0.25)
 
@@ -7682,15 +7349,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.25, 0.25, 18.75)
 mesh = SubResource("BoxMesh_2fi54")
 
 [node name="@CollisionShape3D@152112" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@152113" unique_id=1687075250]
-shape = SubResource("BoxShape3D_kjd32")
-
-[node name="@StaticBody3D@152116" type="StaticBody3D" parent="@Node3D@146902" unique_id=492241590]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.25, 0.25, 19.25)
-
-[node name="@MeshInstance3D@152114" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@152116" unique_id=1116954850]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@152115" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@152116" unique_id=891776962]
 shape = SubResource("BoxShape3D_kjd32")
 
 [node name="@StaticBody3D@152290" type="StaticBody3D" parent="@Node3D@146902" unique_id=143113760]
@@ -15991,15 +15649,6 @@ mesh = SubResource("BoxMesh_2fi54")
 [node name="@CollisionShape3D@159276" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@159277" unique_id=1323877289]
 shape = SubResource("BoxShape3D_kjd32")
 
-[node name="@StaticBody3D@159280" type="StaticBody3D" parent="@Node3D@146902" unique_id=780937693]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.75, 0.25, 13.25)
-
-[node name="@MeshInstance3D@159278" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@159280" unique_id=581189799]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@159279" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@159280" unique_id=1093708459]
-shape = SubResource("BoxShape3D_kjd32")
-
 [node name="@StaticBody3D@159283" type="StaticBody3D" parent="@Node3D@146902" unique_id=100492332]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.75, 0.25, 13.75)
 
@@ -16713,12 +16362,6 @@ shape = SubResource("BoxShape3D_kjd32")
 
 [node name="@StaticBody3D@159880" type="StaticBody3D" parent="@Node3D@146902" unique_id=387350062]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.75, 0.25, 17.25)
-
-[node name="@MeshInstance3D@159878" type="MeshInstance3D" parent="@Node3D@146902/@StaticBody3D@159880" unique_id=768760839]
-mesh = SubResource("BoxMesh_2fi54")
-
-[node name="@CollisionShape3D@159879" type="CollisionShape3D" parent="@Node3D@146902/@StaticBody3D@159880" unique_id=1361972542]
-shape = SubResource("BoxShape3D_kjd32")
 
 [node name="@StaticBody3D@159883" type="StaticBody3D" parent="@Node3D@146902" unique_id=1057217545]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.75, 0.25, 17.75)
@@ -32528,16 +32171,6 @@ mesh = SubResource("BoxMesh_cqr7f")
 [node name="@CollisionShape3D@201037" type="CollisionShape3D" parent="MiscBlocks/@StaticBody3D@201038" unique_id=1060241862]
 shape = SubResource("BoxShape3D_xfmdq")
 
-[node name="@StaticBody3D@201041" type="StaticBody3D" parent="MiscBlocks" unique_id=1331867483]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.75, 0.25, 19.25)
-metadata/gym_tools_grid_cell = Vector3i(6, 1, 39)
-
-[node name="@MeshInstance3D@201039" type="MeshInstance3D" parent="MiscBlocks/@StaticBody3D@201041" unique_id=2008952591]
-mesh = SubResource("BoxMesh_chrx0")
-
-[node name="@CollisionShape3D@201040" type="CollisionShape3D" parent="MiscBlocks/@StaticBody3D@201041" unique_id=1592306757]
-shape = SubResource("BoxShape3D_tv0sx")
-
 [node name="@StaticBody3D@201044" type="StaticBody3D" parent="MiscBlocks" unique_id=616461098]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.75, 0.25, 17.75)
 metadata/gym_tools_grid_cell = Vector3i(8, 1, 36)
@@ -32578,16 +32211,6 @@ mesh = SubResource("BoxMesh_80g10")
 [node name="@CollisionShape3D@201055" type="CollisionShape3D" parent="MiscBlocks/@StaticBody3D@201056" unique_id=251199533]
 shape = SubResource("BoxShape3D_y43ko")
 
-[node name="@StaticBody3D@201059" type="StaticBody3D" parent="MiscBlocks" unique_id=2030186356]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.75, 0.25, 19.25)
-metadata/gym_tools_grid_cell = Vector3i(8, 1, 39)
-
-[node name="@MeshInstance3D@201057" type="MeshInstance3D" parent="MiscBlocks/@StaticBody3D@201059" unique_id=690922934]
-mesh = SubResource("BoxMesh_ig8ix")
-
-[node name="@CollisionShape3D@201058" type="CollisionShape3D" parent="MiscBlocks/@StaticBody3D@201059" unique_id=1270544713]
-shape = SubResource("BoxShape3D_wc4hp")
-
 [node name="@StaticBody3D@201486" type="StaticBody3D" parent="MiscBlocks" unique_id=267556226]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.25, 0.25, 16.75)
 metadata/gym_tools_grid_cell = Vector3i(7, 1, 34)
@@ -32617,26 +32240,6 @@ mesh = SubResource("BoxMesh_bjiiw")
 
 [node name="@CollisionShape3D@201491" type="CollisionShape3D" parent="MiscBlocks/@StaticBody3D@201492" unique_id=132631800]
 shape = SubResource("BoxShape3D_t3ddo")
-
-[node name="@StaticBody3D@201495" type="StaticBody3D" parent="MiscBlocks" unique_id=477543736]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.25, 0.25, 19.75)
-metadata/gym_tools_grid_cell = Vector3i(5, 1, 40)
-
-[node name="@MeshInstance3D@201493" type="MeshInstance3D" parent="MiscBlocks/@StaticBody3D@201495" unique_id=993429119]
-mesh = SubResource("BoxMesh_oa42p")
-
-[node name="@CollisionShape3D@201494" type="CollisionShape3D" parent="MiscBlocks/@StaticBody3D@201495" unique_id=1442990606]
-shape = SubResource("BoxShape3D_agmp2")
-
-[node name="@StaticBody3D@201501" type="StaticBody3D" parent="MiscBlocks" unique_id=1228193301]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.25, 0.25, 19.25)
-metadata/gym_tools_grid_cell = Vector3i(5, 1, 39)
-
-[node name="@MeshInstance3D@201499" type="MeshInstance3D" parent="MiscBlocks/@StaticBody3D@201501" unique_id=1392880641]
-mesh = SubResource("BoxMesh_sbmsk")
-
-[node name="@CollisionShape3D@201500" type="CollisionShape3D" parent="MiscBlocks/@StaticBody3D@201501" unique_id=1571651458]
-shape = SubResource("BoxShape3D_2nxll")
 
 [node name="@StaticBody3D@201504" type="StaticBody3D" parent="MiscBlocks" unique_id=1796631131]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.25, 0.25, 17.75)
@@ -32697,26 +32300,6 @@ mesh = SubResource("BoxMesh_u3fy7")
 
 [node name="@CollisionShape3D@201518" type="CollisionShape3D" parent="MiscBlocks/@StaticBody3D@201519" unique_id=1914743289]
 shape = SubResource("BoxShape3D_1gxs6")
-
-[node name="@StaticBody3D@201522" type="StaticBody3D" parent="MiscBlocks" unique_id=132460327]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.25, 0.25, 19.25)
-metadata/gym_tools_grid_cell = Vector3i(7, 1, 39)
-
-[node name="@MeshInstance3D@201520" type="MeshInstance3D" parent="MiscBlocks/@StaticBody3D@201522" unique_id=465558701]
-mesh = SubResource("BoxMesh_8junh")
-
-[node name="@CollisionShape3D@201521" type="CollisionShape3D" parent="MiscBlocks/@StaticBody3D@201522" unique_id=800361634]
-shape = SubResource("BoxShape3D_0xd3x")
-
-[node name="@StaticBody3D@201525" type="StaticBody3D" parent="MiscBlocks" unique_id=1998150458]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.25, 0.25, 18.75)
-metadata/gym_tools_grid_cell = Vector3i(5, 1, 38)
-
-[node name="@MeshInstance3D@201523" type="MeshInstance3D" parent="MiscBlocks/@StaticBody3D@201525" unique_id=949275831]
-mesh = SubResource("BoxMesh_qpr2h")
-
-[node name="@CollisionShape3D@201524" type="CollisionShape3D" parent="MiscBlocks/@StaticBody3D@201525" unique_id=1839233404]
-shape = SubResource("BoxShape3D_gyfyc")
 
 [node name="@StaticBody3D@201528" type="StaticBody3D" parent="MiscBlocks" unique_id=1863732271]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.25, 0.25, 12.75)
